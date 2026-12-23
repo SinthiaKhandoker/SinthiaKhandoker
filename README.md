@@ -1,25 +1,33 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/kantha-header.svg"><source media="(prefers-color-scheme: light)" srcset="assets/kantha-header.svg"><img src="assets/kantha-header.svg" alt="Sinthia Khandoker, in Bangla and English. I build web apps that read well in Bangla and English." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/header.svg"><source media="(prefers-color-scheme: light)" srcset="images/header.svg"><img src="images/header.svg" alt="Sinthia Khandoker" width="100%"></picture>
 
-I studied Computer Science and Engineering at BRAC University. Now I work part-time and remotely as an **AI Observation Specialist** at Invigilo Technologies.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/typing.svg"><source media="(prefers-color-scheme: light)" srcset="images/typing.svg"><img align="right" src="images/typing.svg" alt="A girl typing on a laptop" width="38%"></picture>
 
-The parts of an app I enjoy most are the ones people touch: a chat, a booking, a receipt, a page that finally makes sense in Bangla. This page is sewn like a *nakshi kantha*, the embroidered quilts made in Bengal from old saris.
+### Hi, I'm Sinthia
 
-## Pick a patch
+I studied CSE at BRAC University. I work part-time as an AI Observation Specialist at Invigilo Technologies.
 
-Each patch is a project. Click one to unfold it and see the part I made.
+During university I made web apps with my teammates, mostly using Django and React. For my thesis we used machine learning to predict antibiotic resistance.
+
+You can find me on [LinkedIn](https://www.linkedin.com/in/sinthia-khandoker-185435315/).
+
+<br clear="right">
+
+## Projects
+
+Click a project to see what I worked on.
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/patch-safebook.svg"><source media="(prefers-color-scheme: light)" srcset="assets/patch-safebook.svg"><img src="assets/patch-safebook.svg" alt="SafeBook: a social network that keeps posts and chats encrypted. Click to unfold." width="96%"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="images/project-safebook.svg"><source media="(prefers-color-scheme: light)" srcset="images/project-safebook.svg"><img src="images/project-safebook.svg" alt="SafeBook: a social network that keeps posts and chats encrypted. Click to open." width="96%"></picture></summary>
 
 With Faiaz Abrar Zaman Pronoy, for our cryptography course.
 
-**What I made**
+**My part**
 
 - Friends and friend requests
 - One-to-one chat and the profile pages
 - Sign up, with the password strength meter
 
-**Made with** Django, SQLite
+**Built with** Django, SQLite
 
 [Try SafeBook](https://fazpronoy.pythonanywhere.com) or [read the code](https://github.com/SinthiaKhandoker/SafeBook)
 
@@ -27,17 +35,17 @@ With Faiaz Abrar Zaman Pronoy, for our cryptography course.
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/patch-potherbondhu.svg"><source media="(prefers-color-scheme: light)" srcset="assets/patch-potherbondhu.svg"><img src="assets/patch-potherbondhu.svg" alt="Pother Bondhu: an animal rescue network for Dhaka. Click to unfold." width="96%"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="images/project-potherbondhu.svg"><source media="(prefers-color-scheme: light)" srcset="images/project-potherbondhu.svg"><img src="images/project-potherbondhu.svg" alt="Pother Bondhu: an animal rescue network for Dhaka. Click to open." width="96%"></picture></summary>
 
-With Faiaz Abrar Zaman Pronoy. The name means "a friend of the street".
+With Faiaz Abrar Zaman Pronoy. It started as SavePaws in 2025.
 
-**What I made**
+**My part**
 
 - The rescue board and the volunteer pages
 - Teams and invitations
 - The Bangla translation
 
-**Made with** React, Node.js, Express, MongoDB
+**Built with** React, Node.js, Express, MongoDB
 
 [Try Pother Bondhu](https://pother-bondhu.onrender.com) or [read the code](https://github.com/SinthiaKhandoker/Pother-Bondhu)
 
@@ -45,17 +53,17 @@ With Faiaz Abrar Zaman Pronoy. The name means "a friend of the street".
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/patch-coursecompass.svg"><source media="(prefers-color-scheme: light)" srcset="assets/patch-coursecompass.svg"><img src="assets/patch-coursecompass.svg" alt="BRACU Course Compass: course reviews and a study desk. Click to unfold." width="96%"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="images/project-coursecompass.svg"><source media="(prefers-color-scheme: light)" srcset="images/project-coursecompass.svg"><img src="images/project-coursecompass.svg" alt="BRACU Course Compass: course reviews and a study desk. Click to open." width="96%"></picture></summary>
 
 With Faiaz Abrar Zaman Pronoy, for our software engineering course.
 
-**What I made**
+**My part**
 
 - Course reviews, helpful votes and comments
-- The study desk: tasks, calendar, notes and a focus timer
+- Study desk: tasks, calendar, notes and focus timer
 - The Bangla translation
 
-**Made with** React, TypeScript, Node.js, MongoDB
+**Built with** React, TypeScript, Node.js, MongoDB
 
 [Try BRACU Course Compass](https://bracu-course-compass.onrender.com) or [read the code](https://github.com/SinthiaKhandoker/BRACU-Course-Compass)
 
@@ -63,16 +71,16 @@ With Faiaz Abrar Zaman Pronoy, for our software engineering course.
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/patch-rentorium.svg"><source media="(prefers-color-scheme: light)" srcset="assets/patch-rentorium.svg"><img src="assets/patch-rentorium.svg" alt="Rentorium: rent or buy homes, offices and land in Bangladesh. Click to unfold." width="96%"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="images/project-rentorium.svg"><source media="(prefers-color-scheme: light)" srcset="images/project-rentorium.svg"><img src="images/project-rentorium.svg" alt="Rentorium: rent or buy homes, offices and land in Bangladesh. Click to open." width="96%"></picture></summary>
 
 With Faiaz Abrar Zaman Pronoy and Md. Jahirul Islam Zishan, for our system design course.
 
-**What I made**
+**My part**
 
 - Viewing bookings and the owner dashboard
 - Reviews, saved properties and the compare page
 
-**Made with** Django, SQLite
+**Built with** Django, SQLite
 
 [Try Rentorium](https://faiazpronoy.pythonanywhere.com) or [read the code](https://github.com/SinthiaKhandoker/Rentorium)
 
@@ -80,17 +88,17 @@ With Faiaz Abrar Zaman Pronoy and Md. Jahirul Islam Zishan, for our system desig
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/patch-takalagbe.svg"><source media="(prefers-color-scheme: light)" srcset="assets/patch-takalagbe.svg"><img src="assets/patch-takalagbe.svg" alt="TakaLagbe: a digital wallet. Click to unfold." width="96%"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="images/project-takalagbe.svg"><source media="(prefers-color-scheme: light)" srcset="images/project-takalagbe.svg"><img src="images/project-takalagbe.svg" alt="TakaLagbe: a digital wallet. Click to open." width="96%"></picture></summary>
 
 With Faiaz Abrar Zaman Pronoy and Md. Jahirul Islam Zishan, for our database course.
 
-**What I made**
+**My part**
 
 - Bill and tuition payments, and the biller lists
 - Statements and receipts
 - The Bangla translation
 
-**Made with** PHP, MySQL
+**Built with** PHP, MySQL
 
 [Try TakaLagbe](https://takalagbe.site.je) or [read the code](https://github.com/SinthiaKhandoker/TakaLagbe)
 
@@ -98,26 +106,24 @@ With Faiaz Abrar Zaman Pronoy and Md. Jahirul Islam Zishan, for our database cou
 </details>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/patch-trilens.svg"><source media="(prefers-color-scheme: light)" srcset="assets/patch-trilens.svg"><img src="assets/patch-trilens.svg" alt="TriLens-AMR: my undergraduate thesis on antibiotic resistance. Click to unfold." width="96%"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="images/project-trilens.svg"><source media="(prefers-color-scheme: light)" srcset="images/project-trilens.svg"><img src="images/project-trilens.svg" alt="TriLens-AMR: my undergraduate thesis on antibiotic resistance. Click to open." width="96%"></picture></summary>
 
-By a team of five. We trained models on 6,962 <i>E. coli</i> genomes to predict resistance to seven antibiotics, then tested how well that holds up on unfamiliar strains.
+Undergraduate thesis, team of five. We trained models on 6,962 <i>E. coli</i> genomes to predict resistance to seven antibiotics.
 
-**Made with** Python, PyTorch
+**Built with** Python, PyTorch
 
 [Read the code](https://github.com/SinthiaKhandoker/TriLens-AMR)
 
 <br>
 </details>
 
-Two smaller ones from my courses: [Submarine Saga](https://github.com/SinthiaKhandoker/Submarine_Saga), a torpedo duel in Python and OpenGL, and [House Price Prediction](https://github.com/SinthiaKhandoker/House_Price_Prediction), machine learning on house sales.
+Other course projects: [Submarine Saga](https://github.com/SinthiaKhandoker/Submarine_Saga) (a game in Python and OpenGL) and [House Price Prediction](https://github.com/SinthiaKhandoker/House_Price_Prediction) (machine learning).
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/vine.svg"><source media="(prefers-color-scheme: light)" srcset="assets/vine.svg"><img src="assets/vine.svg" alt="" width="100%"></picture>
+## Tools I have used
 
-## My thread box
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/tools.svg"><source media="(prefers-color-scheme: light)" srcset="images/tools.svg"><img src="images/tools.svg" alt="Python, JavaScript, TypeScript, PHP, SQL, Git, React, Django, Node.js, Express, MongoDB and MySQL" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/threads.svg"><source media="(prefers-color-scheme: light)" srcset="assets/threads.svg"><img src="assets/threads.svg" alt="Python, JavaScript, TypeScript, PHP, SQL, Git, React, Django, Node.js, Express, MongoDB and MySQL" width="100%"></picture>
+## Contact
 
-## Say hello
-
-<a href="https://www.linkedin.com/in/sinthia-khandoker-185435315/"><img src="assets/label-linkedin.svg" alt="LinkedIn" height="56"></a>
-<a href="https://github.com/SinthiaKhandoker?tab=repositories"><img src="assets/label-repos.svg" alt="My repositories" height="56"></a>
+<a href="https://www.linkedin.com/in/sinthia-khandoker-185435315/"><img src="images/button-linkedin.svg" alt="LinkedIn" height="44"></a>
+<a href="https://github.com/SinthiaKhandoker?tab=repositories"><img src="images/button-repos.svg" alt="My repositories" height="44"></a>
