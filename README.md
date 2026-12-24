@@ -16,7 +16,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/typing.svg"><source media="(prefers-color-scheme: light)" srcset="images/typing.svg"><img align="right" src="images/typing.svg" alt="A woman typing on a laptop" width="36%"></picture>
 
-- 🎓 I completed my **B.Sc. in Computer Science and Engineering** at [BRAC University](https://www.bracu.ac.bd/) with a **CGPA of 3.63/4.00** and an **A+ in my thesis**.
+- 🎓 I completed my **B.Sc. in Computer Science and Engineering** at [BRAC University](https://www.bracu.ac.bd/) in 2026, with an **A+ in my thesis**.
 - 💼 I work remotely as an **AI Observation Specialist** at Invigilo AI, reviewing AI-generated observations and checking detection accuracy.
 - 💻 I build full-stack web apps in small teams: secure messaging, animal rescue, course planning, property rental and digital payments.
 - 🧬 My thesis used **machine learning on bacterial genomes** to predict antibiotic resistance.
@@ -27,11 +27,11 @@
 
 ### 🏆 Highlights
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/highlights.svg"><source media="(prefers-color-scheme: light)" srcset="images/highlights.svg"><img src="images/highlights.svg" alt="CGPA 3.63 out of 4.00 over 136 credits at BRAC University. A+ in my thesis, in a five-member team. On the merit lists 4 times: Vice Chancellor's List once and Dean's List 3 times. 5 live web apps. 3 apps translated into Bangla. Best semester GPA 3.93, Summer 2024." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/highlights.svg"><source media="(prefers-color-scheme: light)" srcset="images/highlights.svg"><img src="images/highlights.svg" alt="136 credits completed for my B.Sc. in CSE at BRAC University. A+ in my thesis, in a five-member team. On the merit lists 4 times: Vice Chancellor's List once and Dean's List 3 times. 5 live web apps. 3 apps translated into Bangla. 6,962 genomes studied in our thesis work." width="100%"></picture>
 
 ### 🎓 Education and Work
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/journey.svg"><source media="(prefers-color-scheme: light)" srcset="images/journey.svg"><img src="images/journey.svg" alt="SSC in Science, GPA 4.89 out of 5.00, Willes Little Flower School and College, 2019. HSC in Science, GPA 4.92 out of 5.00, Siddheswari Girls' College, 2021. B.Sc. in CSE, BRAC University, CGPA 3.63 out of 4.00, 2022 to 2026. AI Observation Specialist at Invigilo AI, remote, June 2026 to now." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/journey.svg"><source media="(prefers-color-scheme: light)" srcset="images/journey.svg"><img src="images/journey.svg" alt="SSC in Science, Willes Little Flower School and College, 2019. HSC in Science, Siddheswari Girls' College, 2021. B.Sc. in CSE, BRAC University, A+ in thesis, 2022 to 2026. AI Observation Specialist at Invigilo AI, remote, June 2026 to now." width="100%"></picture>
 
 ### 🌟 Featured Projects
 
